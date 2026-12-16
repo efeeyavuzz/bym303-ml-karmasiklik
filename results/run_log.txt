@@ -1,0 +1,368 @@
+
+LogReg       n=  10000 seed=0 fit=0.020s inf=0.000s f1=0.667
+LogReg       n=  10000 seed=1 fit=0.030s inf=0.001s f1=0.667
+LogReg       n=  10000 seed=2 fit=0.018s inf=0.000s f1=1.000
+LogReg       n=  10000 seed=3 fit=0.031s inf=0.001s f1=1.000
+LogReg       n=  10000 seed=4 fit=0.020s inf=0.000s f1=0.667
+LogReg       n=  10000 seed=5 fit=0.017s inf=0.000s f1=0.667
+LogReg       n=  10000 seed=6 fit=0.019s inf=0.000s f1=0.800
+LogReg       n=  10000 seed=7 fit=0.022s inf=0.000s f1=0.500
+LogReg       n=  10000 seed=8 fit=0.017s inf=0.000s f1=0.667
+LogReg       n=  10000 seed=9 fit=0.024s inf=0.000s f1=0.500
+[ok] LogReg n=10000 10 seed 37s (toplam 0.6 dk)
+KNN          n=  10000 seed=0 fit=0.001s inf=0.065s f1=0.857
+KNN          n=  10000 seed=1 fit=0.002s inf=0.058s f1=0.800
+KNN          n=  10000 seed=2 fit=0.001s inf=0.060s f1=1.000
+KNN          n=  10000 seed=3 fit=0.002s inf=0.062s f1=1.000
+KNN          n=  10000 seed=4 fit=0.001s inf=0.062s f1=0.800
+KNN          n=  10000 seed=5 fit=0.001s inf=0.058s f1=0.857
+KNN          n=  10000 seed=6 fit=0.002s inf=0.064s f1=0.800
+KNN          n=  10000 seed=7 fit=0.002s inf=0.070s f1=0.800
+KNN          n=  10000 seed=8 fit=0.002s inf=0.057s f1=0.800
+KNN          n=  10000 seed=9 fit=0.001s inf=0.062s f1=0.500
+[ok] KNN n=10000 10 seed 43s (toplam 1.3 dk)
+SVM          n=  10000 seed=0 fit=0.176s inf=0.078s f1=0.000
+SVM          n=  10000 seed=1 fit=0.157s inf=0.081s f1=0.000
+SVM          n=  10000 seed=2 fit=0.162s inf=0.096s f1=0.500
+SVM          n=  10000 seed=3 fit=0.149s inf=0.075s f1=0.500
+SVM          n=  10000 seed=4 fit=0.161s inf=0.073s f1=0.000
+SVM          n=  10000 seed=5 fit=0.151s inf=0.080s f1=0.500
+SVM          n=  10000 seed=6 fit=0.166s inf=0.081s f1=0.000
+SVM          n=  10000 seed=7 fit=0.160s inf=0.085s f1=0.000
+SVM          n=  10000 seed=8 fit=0.158s inf=0.079s f1=0.500
+SVM          n=  10000 seed=9 fit=0.141s inf=0.080s f1=0.000
+[ok] SVM n=10000 10 seed 45s (toplam 2.1 dk)
+DecisionTree n=  10000 seed=0 fit=0.151s inf=0.000s f1=0.600
+DecisionTree n=  10000 seed=1 fit=0.102s inf=0.000s f1=0.400
+DecisionTree n=  10000 seed=2 fit=0.106s inf=0.000s f1=0.857
+DecisionTree n=  10000 seed=3 fit=0.081s inf=0.000s f1=1.000
+DecisionTree n=  10000 seed=4 fit=0.104s inf=0.000s f1=0.571
+DecisionTree n=  10000 seed=5 fit=0.153s inf=0.000s f1=0.571
+DecisionTree n=  10000 seed=6 fit=0.081s inf=0.000s f1=0.400
+DecisionTree n=  10000 seed=7 fit=0.130s inf=0.000s f1=0.800
+DecisionTree n=  10000 seed=8 fit=0.157s inf=0.000s f1=0.500
+DecisionTree n=  10000 seed=9 fit=0.138s inf=0.000s f1=0.400
+[ok] DecisionTree n=10000 10 seed 37s (toplam 2.7 dk)
+RandomForest n=  10000 seed=0 fit=1.611s inf=0.019s f1=0.857
+RandomForest n=  10000 seed=1 fit=1.613s inf=0.021s f1=0.500
+RandomForest n=  10000 seed=2 fit=1.431s inf=0.016s f1=1.000
+RandomForest n=  10000 seed=3 fit=1.183s inf=0.015s f1=1.000
+RandomForest n=  10000 seed=4 fit=1.437s inf=0.019s f1=0.500
+RandomForest n=  10000 seed=5 fit=1.473s inf=0.019s f1=0.857
+RandomForest n=  10000 seed=6 fit=1.197s inf=0.017s f1=0.000
+RandomForest n=  10000 seed=7 fit=1.523s inf=0.017s f1=0.500
+RandomForest n=  10000 seed=8 fit=1.435s inf=0.018s f1=0.800
+RandomForest n=  10000 seed=9 fit=1.560s inf=0.019s f1=0.800
+[ok] RandomForest n=10000 10 seed 46s (toplam 3.5 dk)
+LightGBM     n=  10000 seed=0 fit=0.360s inf=0.011s f1=0.571
+LightGBM     n=  10000 seed=1 fit=0.483s inf=0.023s f1=0.044
+LightGBM     n=  10000 seed=2 fit=0.385s inf=0.018s f1=0.857
+LightGBM     n=  10000 seed=3 fit=0.431s inf=0.016s f1=0.750
+LightGBM     n=  10000 seed=4 fit=0.527s inf=0.020s f1=0.087
+LightGBM     n=  10000 seed=5 fit=0.406s inf=0.015s f1=0.667
+LightGBM     n=  10000 seed=6 fit=0.327s inf=0.012s f1=0.000
+LightGBM     n=  10000 seed=7 fit=0.457s inf=0.023s f1=0.000
+LightGBM     n=  10000 seed=8 fit=0.364s inf=0.014s f1=0.800
+LightGBM     n=  10000 seed=9 fit=0.450s inf=0.018s f1=0.000
+[ok] LightGBM n=10000 10 seed 48s (toplam 4.3 dk)
+XGBoost      n=  10000 seed=0 fit=0.355s inf=0.005s f1=0.400
+XGBoost      n=  10000 seed=1 fit=0.166s inf=0.003s f1=0.800
+XGBoost      n=  10000 seed=2 fit=0.178s inf=0.003s f1=1.000
+XGBoost      n=  10000 seed=3 fit=0.141s inf=0.002s f1=1.000
+XGBoost      n=  10000 seed=4 fit=0.157s inf=0.004s f1=0.500
+XGBoost      n=  10000 seed=5 fit=0.182s inf=0.002s f1=0.667
+XGBoost      n=  10000 seed=6 fit=0.176s inf=0.002s f1=0.500
+XGBoost      n=  10000 seed=7 fit=0.157s inf=0.002s f1=0.800
+XGBoost      n=  10000 seed=8 fit=0.140s inf=0.003s f1=0.800
+XGBoost      n=  10000 seed=9 fit=0.157s inf=0.003s f1=1.000
+[ok] XGBoost n=10000 10 seed 46s (toplam 5.0 dk)
+LogReg       n=  25000 seed=0 fit=0.050s inf=0.001s f1=0.800
+LogReg       n=  25000 seed=1 fit=0.050s inf=0.001s f1=0.750
+LogReg       n=  25000 seed=2 fit=0.073s inf=0.001s f1=0.875
+LogReg       n=  25000 seed=3 fit=0.137s inf=0.001s f1=0.889
+LogReg       n=  25000 seed=4 fit=0.077s inf=0.000s f1=0.800
+LogReg       n=  25000 seed=5 fit=0.110s inf=0.001s f1=0.737
+LogReg       n=  25000 seed=6 fit=0.089s inf=0.001s f1=0.462
+LogReg       n=  25000 seed=7 fit=0.070s inf=0.001s f1=0.615
+LogReg       n=  25000 seed=8 fit=0.062s inf=0.001s f1=0.875
+LogReg       n=  25000 seed=9 fit=0.096s inf=0.001s f1=0.571
+[ok] LogReg n=25000 10 seed 41s (toplam 5.7 dk)
+KNN          n=  25000 seed=0 fit=0.003s inf=0.346s f1=0.800
+KNN          n=  25000 seed=1 fit=0.003s inf=0.320s f1=0.706
+KNN          n=  25000 seed=2 fit=0.003s inf=0.319s f1=0.947
+KNN          n=  25000 seed=3 fit=0.003s inf=0.322s f1=0.667
+KNN          n=  25000 seed=4 fit=0.003s inf=0.324s f1=0.842
+KNN          n=  25000 seed=5 fit=0.003s inf=0.550s f1=0.889
+KNN          n=  25000 seed=6 fit=0.006s inf=0.394s f1=0.824
+KNN          n=  25000 seed=7 fit=0.007s inf=0.767s f1=0.875
+KNN          n=  25000 seed=8 fit=0.005s inf=0.505s f1=0.941
+KNN          n=  25000 seed=9 fit=0.004s inf=0.352s f1=0.842
+[ok] KNN n=25000 10 seed 53s (toplam 6.6 dk)
+SVM          n=  25000 seed=0 fit=0.908s inf=0.385s f1=0.364
+SVM          n=  25000 seed=1 fit=0.834s inf=0.476s f1=0.200
+SVM          n=  25000 seed=2 fit=1.289s inf=0.377s f1=0.571
+SVM          n=  25000 seed=3 fit=0.796s inf=0.348s f1=0.364
+SVM          n=  25000 seed=4 fit=0.975s inf=0.406s f1=0.462
+SVM          n=  25000 seed=5 fit=1.111s inf=0.383s f1=0.571
+SVM          n=  25000 seed=6 fit=1.069s inf=0.445s f1=0.200
+SVM          n=  25000 seed=7 fit=1.042s inf=0.452s f1=0.364
+SVM          n=  25000 seed=8 fit=1.049s inf=0.490s f1=0.364
+SVM          n=  25000 seed=9 fit=1.589s inf=0.375s f1=0.500
+[ok] SVM n=25000 10 seed 65s (toplam 7.7 dk)
+DecisionTree n=  25000 seed=0 fit=0.621s inf=0.001s f1=0.667
+DecisionTree n=  25000 seed=1 fit=0.534s inf=0.001s f1=0.556
+DecisionTree n=  25000 seed=2 fit=0.691s inf=0.001s f1=0.889
+DecisionTree n=  25000 seed=3 fit=0.501s inf=0.001s f1=0.762
+DecisionTree n=  25000 seed=4 fit=0.706s inf=0.001s f1=0.737
+DecisionTree n=  25000 seed=5 fit=0.587s inf=0.001s f1=0.762
+DecisionTree n=  25000 seed=6 fit=0.710s inf=0.001s f1=0.353
+DecisionTree n=  25000 seed=7 fit=0.590s inf=0.001s f1=0.556
+DecisionTree n=  25000 seed=8 fit=0.787s inf=0.001s f1=0.667
+DecisionTree n=  25000 seed=9 fit=0.442s inf=0.001s f1=0.625
+[ok] DecisionTree n=25000 10 seed 52s (toplam 8.6 dk)
+RandomForest n=  25000 seed=0 fit=5.740s inf=0.049s f1=0.875
+RandomForest n=  25000 seed=1 fit=5.575s inf=0.035s f1=0.750
+RandomForest n=  25000 seed=2 fit=4.766s inf=0.034s f1=1.000
+RandomForest n=  25000 seed=3 fit=4.734s inf=0.032s f1=0.889
+RandomForest n=  25000 seed=4 fit=5.688s inf=0.045s f1=0.889
+RandomForest n=  25000 seed=5 fit=5.430s inf=0.046s f1=0.889
+RandomForest n=  25000 seed=6 fit=5.507s inf=0.041s f1=0.941
+RandomForest n=  25000 seed=7 fit=6.010s inf=0.043s f1=0.615
+RandomForest n=  25000 seed=8 fit=5.188s inf=0.039s f1=0.875
+RandomForest n=  25000 seed=9 fit=3.914s inf=0.028s f1=0.875
+[ok] RandomForest n=25000 10 seed 81s (toplam 9.9 dk)
+LightGBM     n=  25000 seed=0 fit=0.511s inf=0.034s f1=0.571
+LightGBM     n=  25000 seed=1 fit=0.579s inf=0.033s f1=0.261
+LightGBM     n=  25000 seed=2 fit=0.494s inf=0.044s f1=0.800
+LightGBM     n=  25000 seed=3 fit=0.851s inf=0.062s f1=0.353
+LightGBM     n=  25000 seed=4 fit=0.719s inf=0.044s f1=0.324
+LightGBM     n=  25000 seed=5 fit=0.651s inf=0.036s f1=0.947
+LightGBM     n=  25000 seed=6 fit=0.864s inf=0.053s f1=0.000
+LightGBM     n=  25000 seed=7 fit=0.526s inf=0.026s f1=0.750
+LightGBM     n=  25000 seed=8 fit=0.583s inf=0.032s f1=0.750
+LightGBM     n=  25000 seed=9 fit=0.752s inf=0.048s f1=0.273
+[ok] LightGBM n=25000 10 seed 53s (toplam 10.8 dk)
+XGBoost      n=  25000 seed=0 fit=0.346s inf=0.005s f1=0.800
+XGBoost      n=  25000 seed=1 fit=0.352s inf=0.007s f1=0.750
+XGBoost      n=  25000 seed=2 fit=0.387s inf=0.005s f1=0.947
+XGBoost      n=  25000 seed=3 fit=0.377s inf=0.007s f1=0.750
+XGBoost      n=  25000 seed=4 fit=0.418s inf=0.009s f1=0.889
+XGBoost      n=  25000 seed=5 fit=1.178s inf=0.008s f1=0.947
+XGBoost      n=  25000 seed=6 fit=0.418s inf=0.006s f1=0.889
+XGBoost      n=  25000 seed=7 fit=0.482s inf=0.008s f1=0.875
+XGBoost      n=  25000 seed=8 fit=0.598s inf=0.009s f1=0.875
+XGBoost      n=  25000 seed=9 fit=0.446s inf=0.006s f1=0.875
+[ok] XGBoost n=25000 10 seed 53s (toplam 11.7 dk)
+LogReg       n=  50000 seed=0 fit=0.179s inf=0.002s f1=0.800
+LogReg       n=  50000 seed=1 fit=0.105s inf=0.002s f1=0.519
+LogReg       n=  50000 seed=2 fit=0.134s inf=0.001s f1=0.593
+LogReg       n=  50000 seed=3 fit=0.164s inf=0.002s f1=0.733
+LogReg       n=  50000 seed=4 fit=0.222s inf=0.002s f1=0.727
+LogReg       n=  50000 seed=5 fit=0.112s inf=0.002s f1=0.733
+LogReg       n=  50000 seed=6 fit=0.133s inf=0.001s f1=0.625
+LogReg       n=  50000 seed=7 fit=0.148s inf=0.001s f1=0.500
+LogReg       n=  50000 seed=8 fit=0.119s inf=0.001s f1=0.643
+LogReg       n=  50000 seed=9 fit=0.124s inf=0.001s f1=0.667
+[ok] LogReg n=50000 10 seed 44s (toplam 12.4 dk)
+KNN          n=  50000 seed=0 fit=0.005s inf=1.270s f1=0.733
+KNN          n=  50000 seed=1 fit=0.004s inf=1.277s f1=0.552
+KNN          n=  50000 seed=2 fit=0.004s inf=1.283s f1=0.800
+KNN          n=  50000 seed=3 fit=0.007s inf=2.159s f1=0.667
+KNN          n=  50000 seed=4 fit=0.008s inf=1.572s f1=0.733
+KNN          n=  50000 seed=5 fit=0.006s inf=1.386s f1=0.759
+KNN          n=  50000 seed=6 fit=0.006s inf=1.503s f1=0.824
+KNN          n=  50000 seed=7 fit=0.005s inf=1.600s f1=0.667
+KNN          n=  50000 seed=8 fit=0.006s inf=1.565s f1=0.839
+KNN          n=  50000 seed=9 fit=0.006s inf=1.496s f1=0.733
+[ok] KNN n=50000 10 seed 48s (toplam 13.2 dk)
+SVM          n=  50000 seed=0 fit=2.848s inf=1.111s f1=0.455
+SVM          n=  50000 seed=1 fit=3.658s inf=1.345s f1=0.417
+SVM          n=  50000 seed=2 fit=3.471s inf=1.172s f1=0.640
+SVM          n=  50000 seed=3 fit=2.880s inf=1.067s f1=0.500
+SVM          n=  50000 seed=4 fit=2.589s inf=1.171s f1=0.381
+SVM          n=  50000 seed=5 fit=2.823s inf=1.128s f1=0.500
+SVM          n=  50000 seed=6 fit=2.906s inf=1.080s f1=0.480
+SVM          n=  50000 seed=7 fit=3.127s inf=1.148s f1=0.500
+SVM          n=  50000 seed=8 fit=2.574s inf=1.382s f1=0.455
+SVM          n=  50000 seed=9 fit=2.849s inf=1.177s f1=0.500
+[ok] SVM n=50000 10 seed 64s (toplam 14.3 dk)
+DecisionTree n=  50000 seed=0 fit=1.630s inf=0.003s f1=0.690
+DecisionTree n=  50000 seed=1 fit=1.895s inf=0.003s f1=0.600
+DecisionTree n=  50000 seed=2 fit=1.502s inf=0.004s f1=0.733
+DecisionTree n=  50000 seed=3 fit=1.820s inf=0.003s f1=0.750
+DecisionTree n=  50000 seed=4 fit=1.583s inf=0.002s f1=0.562
+DecisionTree n=  50000 seed=5 fit=2.068s inf=0.004s f1=0.706
+DecisionTree n=  50000 seed=6 fit=1.437s inf=0.003s f1=0.667
+DecisionTree n=  50000 seed=7 fit=1.630s inf=0.004s f1=0.533
+DecisionTree n=  50000 seed=8 fit=1.532s inf=0.003s f1=0.647
+DecisionTree n=  50000 seed=9 fit=1.899s inf=0.003s f1=0.650
+[ok] DecisionTree n=50000 10 seed 49s (toplam 15.1 dk)
+RandomForest n=  50000 seed=0 fit=18.362s inf=0.113s f1=0.786
+RandomForest n=  50000 seed=1 fit=20.608s inf=0.119s f1=0.593
+RandomForest n=  50000 seed=2 fit=17.564s inf=0.117s f1=0.759
+RandomForest n=  50000 seed=3 fit=14.813s inf=0.103s f1=0.800
+RandomForest n=  50000 seed=4 fit=20.947s inf=0.123s f1=0.690
+RandomForest n=  50000 seed=5 fit=20.420s inf=0.135s f1=0.875
+RandomForest n=  50000 seed=6 fit=17.865s inf=0.124s f1=0.848
+RandomForest n=  50000 seed=7 fit=20.892s inf=0.131s f1=0.690
+RandomForest n=  50000 seed=8 fit=20.333s inf=0.137s f1=0.714
+RandomForest n=  50000 seed=9 fit=19.048s inf=0.151s f1=0.839
+[ok] RandomForest n=50000 10 seed 226s (toplam 18.9 dk)
+LightGBM     n=  50000 seed=0 fit=1.152s inf=0.110s f1=0.080
+LightGBM     n=  50000 seed=1 fit=1.064s inf=0.051s f1=0.571
+LightGBM     n=  50000 seed=2 fit=1.108s inf=0.060s f1=0.621
+LightGBM     n=  50000 seed=3 fit=1.147s inf=0.050s f1=0.774
+LightGBM     n=  50000 seed=4 fit=1.165s inf=0.087s f1=0.110
+LightGBM     n=  50000 seed=5 fit=1.162s inf=0.057s f1=0.733
+LightGBM     n=  50000 seed=6 fit=1.339s inf=0.096s f1=0.032
+LightGBM     n=  50000 seed=7 fit=1.239s inf=0.097s f1=0.127
+LightGBM     n=  50000 seed=8 fit=1.167s inf=0.094s f1=0.110
+LightGBM     n=  50000 seed=9 fit=1.068s inf=0.058s f1=0.722
+[ok] LightGBM n=50000 10 seed 52s (toplam 19.8 dk)
+XGBoost      n=  50000 seed=0 fit=0.841s inf=0.012s f1=0.800
+XGBoost      n=  50000 seed=1 fit=0.797s inf=0.012s f1=0.643
+XGBoost      n=  50000 seed=2 fit=0.790s inf=0.014s f1=0.759
+XGBoost      n=  50000 seed=3 fit=0.752s inf=0.012s f1=0.800
+XGBoost      n=  50000 seed=4 fit=0.857s inf=0.014s f1=0.733
+XGBoost      n=  50000 seed=5 fit=1.183s inf=0.014s f1=0.800
+XGBoost      n=  50000 seed=6 fit=1.356s inf=0.017s f1=0.812
+XGBoost      n=  50000 seed=7 fit=1.157s inf=0.013s f1=0.690
+XGBoost      n=  50000 seed=8 fit=0.916s inf=0.012s f1=0.800
+XGBoost      n=  50000 seed=9 fit=0.777s inf=0.014s f1=0.909
+[ok] XGBoost n=50000 10 seed 56s (toplam 20.7 dk)
+LogReg       n= 100000 seed=0 fit=0.406s inf=0.004s f1=0.825
+LogReg       n= 100000 seed=1 fit=0.261s inf=0.003s f1=0.590
+LogReg       n= 100000 seed=2 fit=0.330s inf=0.003s f1=0.678
+LogReg       n= 100000 seed=3 fit=0.208s inf=0.004s f1=0.742
+LogReg       n= 100000 seed=4 fit=0.301s inf=0.006s f1=0.710
+LogReg       n= 100000 seed=5 fit=0.252s inf=0.004s f1=0.678
+LogReg       n= 100000 seed=6 fit=0.491s inf=0.003s f1=0.667
+LogReg       n= 100000 seed=7 fit=0.379s inf=0.003s f1=0.812
+LogReg       n= 100000 seed=8 fit=0.281s inf=0.004s f1=0.767
+LogReg       n= 100000 seed=9 fit=0.298s inf=0.004s f1=0.621
+[ok] LogReg n=100000 10 seed 50s (toplam 21.5 dk)
+KNN          n= 100000 seed=0 fit=0.011s inf=6.287s f1=0.812
+KNN          n= 100000 seed=1 fit=0.016s inf=5.960s f1=0.762
+KNN          n= 100000 seed=2 fit=0.011s inf=6.337s f1=0.928
+KNN          n= 100000 seed=3 fit=0.013s inf=5.721s f1=0.806
+KNN          n= 100000 seed=4 fit=0.008s inf=5.451s f1=0.750
+KNN          n= 100000 seed=5 fit=0.009s inf=5.040s f1=0.754
+KNN          n= 100000 seed=6 fit=0.007s inf=4.905s f1=0.774
+KNN          n= 100000 seed=7 fit=0.007s inf=4.862s f1=0.906
+KNN          n= 100000 seed=8 fit=0.007s inf=4.804s f1=0.800
+KNN          n= 100000 seed=9 fit=0.006s inf=4.788s f1=0.806
+[ok] KNN n=100000 10 seed 86s (toplam 23.0 dk)
+DecisionTree n= 100000 seed=0 fit=2.956s inf=0.004s f1=0.704
+DecisionTree n= 100000 seed=1 fit=4.389s inf=0.005s f1=0.676
+DecisionTree n= 100000 seed=2 fit=4.793s inf=0.005s f1=0.754
+DecisionTree n= 100000 seed=3 fit=4.278s inf=0.005s f1=0.697
+DecisionTree n= 100000 seed=4 fit=3.859s inf=0.005s f1=0.647
+DecisionTree n= 100000 seed=5 fit=4.769s inf=0.006s f1=0.710
+DecisionTree n= 100000 seed=6 fit=4.520s inf=0.006s f1=0.716
+DecisionTree n= 100000 seed=7 fit=5.018s inf=0.006s f1=0.784
+DecisionTree n= 100000 seed=8 fit=4.218s inf=0.005s f1=0.767
+DecisionTree n= 100000 seed=9 fit=5.205s inf=0.006s f1=0.737
+[atla] SVM n=100000 > üst sınır 50000
+[ok] DecisionTree n=100000 10 seed 71s (toplam 24.2 dk)
+RandomForest n= 100000 seed=0 fit=46.792s inf=0.308s f1=0.848
+RandomForest n= 100000 seed=1 fit=51.129s inf=0.292s f1=0.825
+RandomForest n= 100000 seed=2 fit=54.577s inf=0.371s f1=0.912
+RandomForest n= 100000 seed=3 fit=55.772s inf=0.276s f1=0.857
+RandomForest n= 100000 seed=4 fit=43.970s inf=0.274s f1=0.806
+RandomForest n= 100000 seed=5 fit=51.929s inf=0.272s f1=0.774
+RandomForest n= 100000 seed=6 fit=43.887s inf=0.253s f1=0.806
+RandomForest n= 100000 seed=7 fit=46.050s inf=0.294s f1=0.875
+RandomForest n= 100000 seed=8 fit=43.377s inf=0.271s f1=0.772
+RandomForest n= 100000 seed=9 fit=41.662s inf=0.251s f1=0.831
+[ok] RandomForest n=100000 10 seed 521s (toplam 32.8 dk)
+LightGBM     n= 100000 seed=0 fit=1.372s inf=0.139s f1=0.051
+LightGBM     n= 100000 seed=1 fit=1.491s inf=0.155s f1=0.321
+LightGBM     n= 100000 seed=2 fit=1.464s inf=0.148s f1=0.295
+LightGBM     n= 100000 seed=3 fit=1.510s inf=0.149s f1=0.019
+LightGBM     n= 100000 seed=4 fit=1.424s inf=0.134s f1=0.115
+LightGBM     n= 100000 seed=5 fit=1.489s inf=0.147s f1=0.022
+LightGBM     n= 100000 seed=6 fit=1.457s inf=0.159s f1=0.075
+LightGBM     n= 100000 seed=7 fit=1.417s inf=0.149s f1=0.392
+LightGBM     n= 100000 seed=8 fit=1.380s inf=0.148s f1=0.263
+LightGBM     n= 100000 seed=9 fit=1.512s inf=0.133s f1=0.026
+[ok] LightGBM n=100000 10 seed 45s (toplam 33.6 dk)
+XGBoost      n= 100000 seed=0 fit=1.176s inf=0.019s f1=0.000
+XGBoost      n= 100000 seed=1 fit=1.285s inf=0.022s f1=0.000
+XGBoost      n= 100000 seed=2 fit=1.065s inf=0.019s f1=0.000
+XGBoost      n= 100000 seed=3 fit=1.525s inf=0.031s f1=0.024
+XGBoost      n= 100000 seed=4 fit=1.039s inf=0.018s f1=0.000
+XGBoost      n= 100000 seed=5 fit=1.499s inf=0.029s f1=0.000
+XGBoost      n= 100000 seed=6 fit=1.526s inf=0.028s f1=0.000
+XGBoost      n= 100000 seed=7 fit=1.454s inf=0.027s f1=0.000
+XGBoost      n= 100000 seed=8 fit=1.045s inf=0.017s f1=0.000
+XGBoost      n= 100000 seed=9 fit=1.265s inf=0.023s f1=0.000
+[ok] XGBoost n=100000 10 seed 40s (toplam 34.3 dk)
+LogReg       n= 284807 seed=0 fit=0.461s inf=0.005s f1=0.718
+LogReg       n= 284807 seed=1 fit=0.676s inf=0.005s f1=0.766
+LogReg       n= 284807 seed=2 fit=0.580s inf=0.006s f1=0.779
+LogReg       n= 284807 seed=3 fit=0.646s inf=0.005s f1=0.753
+LogReg       n= 284807 seed=4 fit=0.806s inf=0.006s f1=0.766
+LogReg       n= 284807 seed=5 fit=0.477s inf=0.006s f1=0.735
+LogReg       n= 284807 seed=6 fit=0.678s inf=0.005s f1=0.713
+LogReg       n= 284807 seed=7 fit=0.749s inf=0.005s f1=0.724
+LogReg       n= 284807 seed=8 fit=0.648s inf=0.005s f1=0.744
+LogReg       n= 284807 seed=9 fit=0.627s inf=0.005s f1=0.705
+[ok] LogReg n=284807 10 seed 47s (toplam 35.0 dk)
+KNN          n= 284807 seed=0 fit=0.020s inf=38.533s f1=0.814
+KNN          n= 284807 seed=1 fit=0.019s inf=38.269s f1=0.854
+KNN          n= 284807 seed=2 fit=0.019s inf=39.043s f1=0.826
+KNN          n= 284807 seed=3 fit=0.018s inf=38.306s f1=0.878
+KNN          n= 284807 seed=4 fit=0.019s inf=38.232s f1=0.833
+KNN          n= 284807 seed=5 fit=0.019s inf=38.360s f1=0.870
+KNN          n= 284807 seed=6 fit=0.019s inf=38.368s f1=0.785
+KNN          n= 284807 seed=7 fit=0.018s inf=38.470s f1=0.865
+KNN          n= 284807 seed=8 fit=0.019s inf=38.371s f1=0.844
+KNN          n= 284807 seed=9 fit=0.020s inf=38.363s f1=0.844
+[ok] KNN n=284807 10 seed 411s (toplam 41.9 dk)
+DecisionTree n= 284807 seed=0 fit=13.351s inf=0.014s f1=0.723
+DecisionTree n= 284807 seed=1 fit=18.177s inf=0.017s f1=0.736
+DecisionTree n= 284807 seed=2 fit=18.438s inf=0.017s f1=0.810
+DecisionTree n= 284807 seed=3 fit=18.052s inf=0.017s f1=0.764
+DecisionTree n= 284807 seed=4 fit=16.361s inf=0.016s f1=0.751
+DecisionTree n= 284807 seed=5 fit=16.366s inf=0.015s f1=0.798
+DecisionTree n= 284807 seed=6 fit=12.427s inf=0.014s f1=0.728
+DecisionTree n= 284807 seed=7 fit=14.925s inf=0.015s f1=0.779
+DecisionTree n= 284807 seed=8 fit=15.353s inf=0.016s f1=0.777
+DecisionTree n= 284807 seed=9 fit=13.877s inf=0.014s f1=0.729
+[atla] SVM n=284807 > üst sınır 50000
+[ok] DecisionTree n=284807 10 seed 186s (toplam 45.0 dk)
+RandomForest n= 284807 seed=0 fit=191.668s inf=0.988s f1=0.819
+RandomForest n= 284807 seed=1 fit=193.642s inf=1.016s f1=0.888
+RandomForest n= 284807 seed=2 fit=194.834s inf=1.030s f1=0.859
+RandomForest n= 284807 seed=3 fit=194.803s inf=1.043s f1=0.872
+RandomForest n= 284807 seed=4 fit=198.260s inf=1.018s f1=0.849
+RandomForest n= 284807 seed=5 fit=209.463s inf=1.063s f1=0.864
+RandomForest n= 284807 seed=6 fit=193.693s inf=0.964s f1=0.829
+RandomForest n= 284807 seed=7 fit=209.071s inf=1.110s f1=0.859
+RandomForest n= 284807 seed=8 fit=199.853s inf=1.059s f1=0.874
+RandomForest n= 284807 seed=9 fit=193.015s inf=0.991s f1=0.849
+[ok] RandomForest n=284807 10 seed 2018s (toplam 78.6 dk)
+LightGBM     n= 284807 seed=0 fit=3.855s inf=0.274s f1=0.425
+LightGBM     n= 284807 seed=1 fit=3.323s inf=0.229s f1=0.221
+LightGBM     n= 284807 seed=2 fit=3.441s inf=0.243s f1=0.067
+LightGBM     n= 284807 seed=3 fit=3.694s inf=0.288s f1=0.155
+LightGBM     n= 284807 seed=4 fit=3.914s inf=0.287s f1=0.385
+LightGBM     n= 284807 seed=5 fit=3.792s inf=0.280s f1=0.353
+LightGBM     n= 284807 seed=6 fit=3.497s inf=0.306s f1=0.387
+LightGBM     n= 284807 seed=7 fit=3.727s inf=0.276s f1=0.375
+LightGBM     n= 284807 seed=8 fit=4.057s inf=0.279s f1=0.540
+LightGBM     n= 284807 seed=9 fit=3.856s inf=0.273s f1=0.494
+[ok] LightGBM n=284807 10 seed 71s (toplam 79.8 dk)
+XGBoost      n= 284807 seed=0 fit=3.975s inf=0.087s f1=0.800
+XGBoost      n= 284807 seed=1 fit=3.878s inf=0.087s f1=0.853
+XGBoost      n= 284807 seed=2 fit=3.848s inf=0.087s f1=0.865
+XGBoost      n= 284807 seed=3 fit=3.831s inf=0.087s f1=0.851
+XGBoost      n= 284807 seed=4 fit=3.901s inf=0.086s f1=0.840
+XGBoost      n= 284807 seed=5 fit=3.949s inf=0.089s f1=0.831
+XGBoost      n= 284807 seed=6 fit=3.919s inf=0.087s f1=0.791
+XGBoost      n= 284807 seed=7 fit=3.943s inf=0.086s f1=0.822
+XGBoost      n= 284807 seed=8 fit=3.892s inf=0.087s f1=0.817
+XGBoost      n= 284807 seed=9 fit=3.959s inf=0.087s f1=0.823
+[ok] XGBoost n=284807 10 seed 66s (toplam 80.9 dk)
+Bitti.
+

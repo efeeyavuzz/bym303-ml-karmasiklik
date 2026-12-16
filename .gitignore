@@ -1,0 +1,23 @@
+# Veri (Kaggle lisansı gereği depoya konmaz; README'deki komutla indirilir)
+data/
+*.zip
+
+# Sırlar
+kaggle.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# CodeCarbon geçici dosyaları
+emissions.csv
+.codecarbon.config
+
+# Geçici rapor dosyaları
+report/_*.docx
+~$*
+results/quick_runs.csv

@@ -1,0 +1,113 @@
+
+LightGBM     n=  10000 seed=0 fit=0.197s inf=0.007s f1=0.400
+LightGBM     n=  10000 seed=1 fit=0.188s inf=0.006s f1=0.500
+LightGBM     n=  10000 seed=2 fit=0.231s inf=0.007s f1=1.000
+LightGBM     n=  10000 seed=3 fit=0.159s inf=0.005s f1=0.800
+LightGBM     n=  10000 seed=4 fit=0.190s inf=0.006s f1=0.500
+LightGBM     n=  10000 seed=5 fit=0.192s inf=0.006s f1=0.800
+LightGBM     n=  10000 seed=6 fit=0.163s inf=0.006s f1=0.000
+LightGBM     n=  10000 seed=7 fit=0.203s inf=0.007s f1=0.500
+LightGBM     n=  10000 seed=8 fit=0.257s inf=0.007s f1=0.500
+LightGBM     n=  10000 seed=9 fit=0.179s inf=0.006s f1=0.500
+[ok] LightGBM n=10000 10 seed 41s (toplam 0.7 dk)
+XGBoost      n=  10000 seed=0 fit=0.140s inf=0.002s f1=0.400
+XGBoost      n=  10000 seed=1 fit=0.127s inf=0.002s f1=0.800
+XGBoost      n=  10000 seed=2 fit=0.126s inf=0.002s f1=1.000
+XGBoost      n=  10000 seed=3 fit=0.124s inf=0.002s f1=1.000
+XGBoost      n=  10000 seed=4 fit=0.138s inf=0.002s f1=0.500
+XGBoost      n=  10000 seed=5 fit=0.134s inf=0.002s f1=0.857
+XGBoost      n=  10000 seed=6 fit=0.136s inf=0.002s f1=0.500
+XGBoost      n=  10000 seed=7 fit=0.158s inf=0.002s f1=0.800
+XGBoost      n=  10000 seed=8 fit=0.120s inf=0.002s f1=0.800
+XGBoost      n=  10000 seed=9 fit=0.139s inf=0.002s f1=0.800
+[ok] XGBoost n=10000 10 seed 36s (toplam 1.3 dk)
+LightGBM     n=  25000 seed=0 fit=0.386s inf=0.015s f1=0.500
+LightGBM     n=  25000 seed=1 fit=0.388s inf=0.014s f1=0.533
+LightGBM     n=  25000 seed=2 fit=0.448s inf=0.024s f1=0.824
+LightGBM     n=  25000 seed=3 fit=0.373s inf=0.017s f1=0.750
+LightGBM     n=  25000 seed=4 fit=0.451s inf=0.022s f1=0.778
+LightGBM     n=  25000 seed=5 fit=0.416s inf=0.015s f1=0.941
+LightGBM     n=  25000 seed=6 fit=0.433s inf=0.021s f1=0.714
+LightGBM     n=  25000 seed=7 fit=0.427s inf=0.021s f1=0.200
+LightGBM     n=  25000 seed=8 fit=0.388s inf=0.016s f1=0.800
+LightGBM     n=  25000 seed=9 fit=0.297s inf=0.013s f1=0.714
+[ok] LightGBM n=25000 10 seed 45s (toplam 2.0 dk)
+XGBoost      n=  25000 seed=0 fit=0.330s inf=0.005s f1=0.875
+XGBoost      n=  25000 seed=1 fit=0.313s inf=0.005s f1=0.750
+XGBoost      n=  25000 seed=2 fit=0.339s inf=0.005s f1=0.947
+XGBoost      n=  25000 seed=3 fit=0.309s inf=0.005s f1=0.889
+XGBoost      n=  25000 seed=4 fit=0.326s inf=0.005s f1=0.842
+XGBoost      n=  25000 seed=5 fit=0.328s inf=0.005s f1=0.947
+XGBoost      n=  25000 seed=6 fit=0.324s inf=0.005s f1=0.875
+XGBoost      n=  25000 seed=7 fit=0.328s inf=0.005s f1=0.941
+XGBoost      n=  25000 seed=8 fit=0.442s inf=0.008s f1=0.875
+XGBoost      n=  25000 seed=9 fit=0.308s inf=0.005s f1=0.941
+[ok] XGBoost n=25000 10 seed 41s (toplam 2.7 dk)
+LightGBM     n=  50000 seed=0 fit=0.697s inf=0.040s f1=0.786
+LightGBM     n=  50000 seed=1 fit=0.735s inf=0.035s f1=0.643
+LightGBM     n=  50000 seed=2 fit=0.808s inf=0.050s f1=0.759
+LightGBM     n=  50000 seed=3 fit=0.650s inf=0.033s f1=0.828
+LightGBM     n=  50000 seed=4 fit=0.706s inf=0.042s f1=0.615
+LightGBM     n=  50000 seed=5 fit=0.783s inf=0.047s f1=0.800
+LightGBM     n=  50000 seed=6 fit=0.702s inf=0.036s f1=0.714
+LightGBM     n=  50000 seed=7 fit=0.784s inf=0.052s f1=0.560
+LightGBM     n=  50000 seed=8 fit=0.793s inf=0.045s f1=0.786
+LightGBM     n=  50000 seed=9 fit=0.690s inf=0.045s f1=0.839
+[ok] LightGBM n=50000 10 seed 50s (toplam 3.6 dk)
+XGBoost      n=  50000 seed=0 fit=0.664s inf=0.010s f1=0.828
+XGBoost      n=  50000 seed=1 fit=0.658s inf=0.011s f1=0.667
+XGBoost      n=  50000 seed=2 fit=0.661s inf=0.011s f1=0.759
+XGBoost      n=  50000 seed=3 fit=0.632s inf=0.010s f1=0.774
+XGBoost      n=  50000 seed=4 fit=0.644s inf=0.011s f1=0.759
+XGBoost      n=  50000 seed=5 fit=0.669s inf=0.012s f1=0.909
+XGBoost      n=  50000 seed=6 fit=0.631s inf=0.010s f1=0.750
+XGBoost      n=  50000 seed=7 fit=0.688s inf=0.011s f1=0.733
+XGBoost      n=  50000 seed=8 fit=0.678s inf=0.011s f1=0.800
+XGBoost      n=  50000 seed=9 fit=0.654s inf=0.011s f1=0.909
+[ok] XGBoost n=50000 10 seed 44s (toplam 4.3 dk)
+LightGBM     n= 100000 seed=0 fit=1.485s inf=0.108s f1=0.833
+LightGBM     n= 100000 seed=1 fit=1.503s inf=0.131s f1=0.820
+LightGBM     n= 100000 seed=2 fit=1.763s inf=0.133s f1=0.892
+LightGBM     n= 100000 seed=3 fit=2.052s inf=0.116s f1=0.839
+LightGBM     n= 100000 seed=4 fit=1.616s inf=0.143s f1=0.724
+LightGBM     n= 100000 seed=5 fit=1.619s inf=0.120s f1=0.767
+LightGBM     n= 100000 seed=6 fit=1.866s inf=0.115s f1=0.839
+LightGBM     n= 100000 seed=7 fit=2.145s inf=0.135s f1=0.857
+LightGBM     n= 100000 seed=8 fit=2.676s inf=0.153s f1=0.793
+LightGBM     n= 100000 seed=9 fit=1.570s inf=0.131s f1=0.746
+[ok] LightGBM n=100000 10 seed 52s (toplam 5.2 dk)
+XGBoost      n= 100000 seed=0 fit=1.397s inf=0.025s f1=0.892
+XGBoost      n= 100000 seed=1 fit=1.365s inf=0.026s f1=0.812
+XGBoost      n= 100000 seed=2 fit=1.401s inf=0.027s f1=0.930
+XGBoost      n= 100000 seed=3 fit=1.363s inf=0.026s f1=0.831
+XGBoost      n= 100000 seed=4 fit=1.404s inf=0.025s f1=0.806
+XGBoost      n= 100000 seed=5 fit=1.352s inf=0.027s f1=0.794
+XGBoost      n= 100000 seed=6 fit=1.353s inf=0.024s f1=0.848
+XGBoost      n= 100000 seed=7 fit=1.367s inf=0.026s f1=0.839
+XGBoost      n= 100000 seed=8 fit=1.369s inf=0.025s f1=0.839
+XGBoost      n= 100000 seed=9 fit=1.361s inf=0.025s f1=0.825
+[ok] XGBoost n=100000 10 seed 48s (toplam 6.0 dk)
+LightGBM     n= 284807 seed=0 fit=4.329s inf=0.381s f1=0.825
+LightGBM     n= 284807 seed=1 fit=4.254s inf=0.375s f1=0.883
+LightGBM     n= 284807 seed=2 fit=4.265s inf=0.528s f1=0.860
+LightGBM     n= 284807 seed=3 fit=5.132s inf=0.704s f1=0.896
+LightGBM     n= 284807 seed=4 fit=5.462s inf=0.383s f1=0.848
+LightGBM     n= 284807 seed=5 fit=5.915s inf=0.386s f1=0.869
+LightGBM     n= 284807 seed=6 fit=4.281s inf=0.405s f1=0.833
+LightGBM     n= 284807 seed=7 fit=4.430s inf=0.375s f1=0.875
+LightGBM     n= 284807 seed=8 fit=4.238s inf=0.378s f1=0.882
+LightGBM     n= 284807 seed=9 fit=4.373s inf=0.367s f1=0.869
+[ok] LightGBM n=284807 10 seed 84s (toplam 7.4 dk)
+XGBoost      n= 284807 seed=0 fit=3.973s inf=0.085s f1=0.811
+XGBoost      n= 284807 seed=1 fit=3.927s inf=0.085s f1=0.888
+XGBoost      n= 284807 seed=2 fit=3.941s inf=0.086s f1=0.876
+XGBoost      n= 284807 seed=3 fit=3.905s inf=0.089s f1=0.891
+XGBoost      n= 284807 seed=4 fit=3.954s inf=0.086s f1=0.856
+XGBoost      n= 284807 seed=5 fit=3.921s inf=0.087s f1=0.888
+XGBoost      n= 284807 seed=6 fit=3.932s inf=0.086s f1=0.838
+XGBoost      n= 284807 seed=7 fit=4.029s inf=0.086s f1=0.894
+XGBoost      n= 284807 seed=8 fit=4.061s inf=0.087s f1=0.897
+XGBoost      n= 284807 seed=9 fit=4.036s inf=0.086s f1=0.869
+[ok] XGBoost n=284807 10 seed 71s (toplam 8.6 dk)
+Bitti.
+
