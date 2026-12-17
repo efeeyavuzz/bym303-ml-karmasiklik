@@ -47,6 +47,19 @@ def ms(row, col, n=3):
     return f"{sig(row[f'{col}_mean'], n)}±{sig(row[f'{col}_std'], 1)}"
 
 
+def load_authors():
+    """Yazarlar report/authors.json'dan (git'e girmez; kişisel bilgi depoda tutulmaz).
+
+    Biçim: [{"name": "Ad Soyad", "lines": ["Öğrenci No", "Bölüm, Üniversite", "Şehir, Türkiye",
+    "e-posta"]}, ...]. Dosya yoksa sections.AUTHORS yer tutucuları kullanılır.
+    """
+    p = ROOT / "report" / "authors.json"
+    if not p.exists():
+        return S.AUTHORS
+    data = json.loads(p.read_text(encoding="utf-8"))
+    return [(a["name"], a.get("lines", [])) for a in data]
+
+
 def load():
     s = pd.read_csv(RESULTS / "summary.csv")
     sl = pd.read_csv(RESULTS / "slopes.csv")
@@ -139,7 +152,7 @@ def build():
     s, sl, info, raw = load()
     doc = IEEEDoc()
     doc.title(S.TITLE)
-    doc.authors(S.AUTHORS)
+    doc.authors(load_authors())
     doc.start_two_columns()
     doc.abstract("Özet", abstract_text(s, sl))
     doc.keywords("Anahtar Kelimeler", S.KEYWORDS)

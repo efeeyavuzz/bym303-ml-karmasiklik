@@ -27,7 +27,7 @@ src/
   sysinfo.py          donanım ve kütüphane sürümleri
 tests/                veri ve ölçüm modülü testleri (pytest)
 results/              raw_runs.csv, summary.csv, slopes.csv, system_info.json, figures/
-report/               makale üreticisi (IEEE, 2 sütun) ve Makale_BYM303_ML_Karmasiklik.docx
+report/               makale üreticisi (IEEE, 2 sütun); üretilen .docx/.pdf depoya konmaz
 ```
 
 ## Yeniden üretme
@@ -53,3 +53,4 @@ python report/build_report.py
 - **Enerji:** AMD Ryzen işlemcide Intel RAPL (pyRAPL) çalışmaz. Bu yüzden CodeCarbon, CPU enerjisini TDP (45 W) × süreç CPU kullanımı ile tahmin eder. Raporlanan enerji CPU + RAM toplamıdır. Deneylerde GPU kullanılmadığı için GPU'nun boşta tükettiği enerji ayrı sütunda tutulur ve toplama katılmaz.
 - **SVM sınırı:** RBF-SVM'nin eğitim maliyeti O(n²)–O(n³) olduğu için yalnızca n ≤ 50.000 ile koşturulur.
 - **Veri:** `data/` klasörü Kaggle lisansı gereği depoya konmaz; yukarıdaki komutla indirilir.
+- **Rapor:** `python report/build_report.py` makaleyi `report/` altına üretir. Yazar bilgileri isteğe bağlı `report/authors.json` dosyasından okunur. Bu dosya kişisel bilgi içerdiği için depoya konmaz; yoksa yer tutucular kullanılır.

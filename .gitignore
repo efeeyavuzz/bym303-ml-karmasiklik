@@ -21,3 +21,8 @@ emissions.csv
 report/_*.docx
 ~$*
 results/quick_runs.csv
+
+# Rapor ve yazar bilgileri depoya girmez (e-postayla teslim edilir)
+report/authors.json
+report/*.docx
+report/*.pdf
